@@ -1,0 +1,114 @@
+/* :root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #282c34;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*/
+
+body {
+  font-family: 'Tahoma', sans-serif;
+  margin: 0 auto;
+  padding: 2rem;
+  max-width: 80%;
+  background-color: #FAF5EE;
+  color: #244A3B;
+}
+
+header {
+  background-color: #244A3B;
+  color: #202020;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+main {
+  background-color: #F6EEE3;
+  color: #C96D43;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+footer {
+  background-color: #244A3B;
+  color: #FAF5EE;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+nav a {
+  background-color: #F6EEE3;  
+  border:#202020;
+  color: #244A3B;
+  margin: 0 0.5rem;
+  Padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #244A3B;  
+  border:#FAF5EE;
+  color: #F6EEE3;
+  margin: 0 0.5rem;
+  padding: 0.5rem 1rem;
+  text-decoration: none;
+}
+
+table {
+  border: 1px solid #C96D43;
+  width: 85%;
+  margin: 2% auto;
+  border-collapse: collapse;
+}
+
+tr th {
+  background-color: #C96D43;
+  color: #F6EEE3;
+  padding: 1%;
+  border: 1px solid #F6EEE3;
+}
+
+tr td {
+  background-color: #F6EEE3;
+  color: #C96D43;
+  padding: 1%;
+  border: 1px solid #C96D43;
+}
+
+input {
+  color: 202020;
+  padding: 0.5rem;
+  border: 1px solid #C96D43;
+  border-radius: 4px;
+  margin: 0.5rem;
+}
+
+button {
+  background-color: #C96D43;
+  color: #F6EEE3;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+select {
+  padding: 0.5rem;
+  border: 1px solid #C96D43;
+  border-radius: 4px;
+  margin: 0.5rem;
+}
+
+option {
+  background-color: #F6EEE3;
+  color: #C96D43;
+}
